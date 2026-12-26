@@ -46,7 +46,7 @@ AI-Travel-Recommendation-System/
 1. **Tải mã nguồn về máy:**
    - Bấm nút xanh **`<> Code`** trên GitHub → chọn **Download ZIP** và giải nén, hoặc chạy lệnh:
      ```bash
-     git clone [https://github.com/LOK1125/AI-Travel-Recommendation-System.git](https://github.com/LOK1125/AI-Travel-Recommendation-System.git)
+     git clone https://github.com/LOK1125/AI-Travel-Recommendation-System.git
      cd AI-Travel-Recommendation-System
      ```
 
