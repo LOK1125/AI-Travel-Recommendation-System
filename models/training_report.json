@@ -1,0 +1,21 @@
+{
+    "cv_train_accuracy": 100.0,
+    "cv_val_accuracy": 97.5,
+    "overfit_gap": 2.5,
+    "test_accuracy": 95.83,
+    "precision": 96.15,
+    "recall": 95.83,
+    "f1_score": 95.83,
+    "confusion_matrix": [
+        [
+            11,
+            1
+        ],
+        [
+            0,
+            12
+        ]
+    ],
+    "total_samples": 120,
+    "knowledge_base_chunks": 0
+}

@@ -1,0 +1,16 @@
+# Môi trường ảo & cache Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# File cấu hình IDE
+.idea/
+.vscode/
+
+# Biến môi trường / API Key
+.env
+
+# File hệ thống
+.DS_Store
+Thumbs.db
