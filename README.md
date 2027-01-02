@@ -1,5 +1,8 @@
 # 🗺️ AI Travel Recommendation System
 
+## 🌐 Link chạy thử trực tiếp (Live Demo)
+👉 [Mở ứng dụng Du lịch Việt Nam AI](https://DUONG-LINK-CUA-BAN.streamlit.app)
+
 Hệ thống gợi ý địa điểm du lịch Việt Nam thông minh sử dụng **Semantic Search**, **Sentiment Analysis** và **Trợ lý AI (Chatbot)**, hỗ trợ **34 tỉnh/thành hiện tại** cùng **27 tỉnh cũ trước sáp nhập** với dữ liệu **178 địa điểm** kèm ảnh thực tế và tọa độ Google Maps.
 
 ## 📌 Thông tin sinh viên thực hiện
