@@ -388,22 +388,13 @@ def show_place_map_dialog(place_info: dict):
 # 5. THANH BÊN (SIDEBAR)
 # ==========================================
 with st.sidebar:
-    st.title("🇻🇳 Du lịch Việt Nam AI")
+    st.title("Du lịch Việt Nam AI")
     st.caption("Hệ thống gợi ý điểm đến thông minh trên 34 Tỉnh/Thành.")
     st.divider()
 
     col_m1, col_m2 = st.columns(2)
     col_m1.metric("Địa điểm", f"{len(engine.df)}")
     col_m2.metric("Tỉnh/Thành", f"{engine.df['city'].nunique()}")
-    st.metric("Độ chính xác Sentiment AI", f"{engine.sentiment_accuracy}%")
-    st.divider()
-
-    gemini_api_key = st.text_input(
-        "🔑 Gemini API Key (Tùy chọn)",
-        type="password",
-        placeholder="Nhập key nếu muốn dùng LLM Online...",
-        help="Để trống để chạy 100% bằng Offline AI Engine tích hợp sẵn."
-    )
     st.divider()
 
     st.subheader("💡 Gợi ý từ khóa tìm kiếm")
@@ -413,8 +404,16 @@ with st.sidebar:
 - *Di tích lịch sử, văn hóa tâm linh*
 - *Du lịch miệt vườn sông nước, ẩm thực*
     """)
+    st.divider()
 
-
+    # Thu gọn API Key để không làm rối người dùng phổ thông
+    with st.expander("⚙️ Cài đặt nâng cao (Tùy chọn)"):
+        gemini_api_key = st.text_input(
+            "🔑 Gemini API Key",
+            type="password",
+            placeholder="Nhập key để dùng AI Online...",
+            help="Mặc định hệ thống chạy bằng Offline AI Engine tích hợp sẵn."
+        )
 # ==========================================
 # 6. GIAO DIỆN CHÍNH & ĐIỀU HƯỚNG TAB
 # ==========================================
